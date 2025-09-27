@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InsightLab - Discover Your Personality</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #3a1c71, #d76d77, #ffaf7b);
+      color: white;
+      text-align: center;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5em;
+    }
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 1.5em;
+    }
+    .cta-btn {
+      background: #ffffff;
+      color: #3a1c71;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .cta-btn:hover {
+      background: #ffaf7b;
+      color: #fff;
+      transform: scale(1.05);
+    }
+    .logo {
+      max-width: 150px;
+      margin-bottom: 20px;
+    }
+    iframe {
+      margin-top: 30px;
+      border-radius: 20px;
+      border: none;
+      width: 100%;
+      max-width: 600px;
+      height: 700px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="YOUR_LOGO_URL_HERE" alt="InsightLab Logo" class="logo" />
+    <h1>Welcome to InsightLab</h1>
+    <p>Discover your personality profile through our unique test. Answer a few questions and reveal your inner strengths.</p>
+    <a href="#quiz" class="cta-btn">Start the Test</a>
+    <iframe id="quiz" src="https://form.typeform.com/to/mFDUrY4O" allowfullscreen></iframe>
+  </div>
+</body>
+</html>
